@@ -11,9 +11,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Практическая работа №3',
+      title: 'Практическая работа №4',
       theme: ThemeData(primarySwatch: Colors.blue),
-      home: const Mainscreen(),
+      home: const MainScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
