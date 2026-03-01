@@ -1,19 +1,22 @@
 import 'package:flutter/material.dart';
-import 'screens/MainScreen.dart';
+import 'features/games/screens/game_list_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const GameTrackerApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class GameTrackerApp extends StatelessWidget {
+  const GameTrackerApp({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Практическая работа №4',
-      theme: ThemeData(primarySwatch: Colors.blue),
-      home: const MainScreen(),
+      title: '5 практика',
+      theme: ThemeData(
+        primarySwatch: Colors.deepPurple,
+        visualDensity: VisualDensity.adaptivePlatformDensity,
+      ),
+      home: const GameListScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
