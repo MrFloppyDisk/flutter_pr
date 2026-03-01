@@ -13,10 +13,10 @@ import 'package:pr2/main.dart';
 void main() {
   testWidgets('Game tracker smoke test', (WidgetTester tester) async {
     await tester.pumpWidget(const GameTrackerApp());
-    await tester.pumpAndSettle();
+    await tester.pump(const Duration(milliseconds: 300));
 
-    expect(find.text('GameTracker'), findsOneWidget);
+    expect(find.text('Учёт игр'), findsOneWidget);
     expect(find.byIcon(Icons.add), findsOneWidget);
-    expect(find.text('Hollow Knight'), findsOneWidget);
+    expect(find.text('The Witcher 3'), findsOneWidget);
   });
 }
